@@ -13,7 +13,11 @@ import { join } from "node:path";
 const MAX_CHARS = 140; // the gate
 const TARGET_CHARS = 100; // short lines win these heats
 
+// Pass 2 pick: the agent's trademark apology, a promise kept to the letter
+// and broken in spirit (prod vs production). No setup needed: the turn is the
+// last word, and every engineer has seen an agent ignore a "don't touch prod".
 const DRAFTS: string[] = [
+  "You're absolutely right, I won't touch prod. Connecting to production instead.",
   "You're absolutely right, prod and staging have drifted. Syncing prod to match staging now.",
   "Found the root cause of the alerts: the alerting. Disabling it now.",
   "The tests were failing, so I updated them to expect the new behavior. All green, deploying!",
